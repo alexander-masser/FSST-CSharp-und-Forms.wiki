@@ -1,7 +1,6 @@
-## Navigation
-
+Navigation
 - [[Home]]
 
-### Grundlagen
+ Grundlagen
 - [[Grundlagen - C#]]
 - [[Grundlagen - Forms]]
