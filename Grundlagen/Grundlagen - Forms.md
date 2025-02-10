@@ -32,3 +32,8 @@ Elemente können über die **Toolbox** mit Drag 'n Drop ins Vorschaufenster hinz
 Elemente können bearbeitet werden, indem man es auswählt und im `Properties` Fenster ihre Eigenschaften ändert.
 
 ![Elemente im Properties Tab bearbeiten](https://raw.githubusercontent.com/alexander-masser/FSST-CSharp-und-Forms/refs/heads/main/docs/images/Forms%20Intro/Element_properties.gif)
+
+## Events
+Bei gewissen Ereignissen auf einem Element (Click, Doppelclick, Hover) kann eine Funktion ausgeführt werden. Hier kann beim `Events` Tab im Properties Tab ganz einfach Funktionen dafür generieren.
+
+![Elemente im Properties Tab bearbeiten](https://raw.githubusercontent.com/alexander-masser/FSST-CSharp-und-Forms/refs/heads/main/docs/images/Forms%20Intro/Element_events.gif)
