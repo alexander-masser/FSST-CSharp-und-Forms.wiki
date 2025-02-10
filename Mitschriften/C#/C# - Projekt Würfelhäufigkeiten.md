@@ -1,5 +1,10 @@
 # Projekt Würfelhäufigkeiten
 
+`27.01.2025 - 03.02.2025`
+
+In dieser Einheit wurde ein Programm mit folgenden Vorraussetzungen programmiert:
+- Anzahl der Würfe einlesen und speichern
+- Anzahl der Häufigkeiten der einzelnen Zahlen ausgeben
 
 ## Program.cs
 ```cs
