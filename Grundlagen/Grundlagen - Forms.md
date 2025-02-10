@@ -12,3 +12,10 @@ Forms ist eine von Microsoft, auf C# bzw. .NET basierendes GUI Framework. Anders
 
 Nun sollte man einen Screen sehen der diesem Screenshot ähnelt:
 ![Screenshot der Forms Umgebung](https://github.com/alexander-masser/FSST-CSharp-und-Forms/blob/main/docs/images/Forms%20Intro/env.png)
+
+5. Unter dem Tab `View` sollte man für vereinfachtes Arbeiten unteranterem folgende Fenster hervorrufen:
+- ``Solution Explorer``: Ein Dateiexplorer für die Projektdateien
+- `Toolbox`: Hier findet man GUI Elemente, wie Texte, Buttons, und weiteres. Diese kann man über Drag n' Drop in das Vorschaufenster ziehen.
+- `Properties Window`: Hier kann man Eigenschaften des momentan ausgewählten GUI Elements einsehen.
+
+![Screenshot von dem View Tab](https://github.com/alexander-masser/FSST-CSharp-und-Forms/blob/main/docs/images/Forms%20Intro/view.png)
