@@ -4,7 +4,7 @@
 
 Diese Einheit lag Fokus darauf, die Grundlagen von C# zu erlernen.
 
-# Program.cs
+## Program.cs
 
 ```cs
 namespace Einfuehrung
@@ -69,7 +69,7 @@ namespace Einfuehrung
 
 ```
 
-# Erklärung
+## Erklärung
 
 Gehen wir mal Schritt für Schritt den Code durch.
 
