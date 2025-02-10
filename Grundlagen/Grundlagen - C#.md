@@ -196,3 +196,25 @@ Häufige Umwandlungen:
 - `Convert.ToInt32(var)`: Gibt einen 32 Bit Integer Wert zurück
 - `Convert.toDouble(var)`: Gibt eine double zurück
 - `Convert.ToString(var)`: Gibt einen String zurück
+
+### Math
+
+Die `Math` Klasse wird für Mathematische Operationen verwendet.
+
+Beispiele:
+
+#### `Math.Round()`
+Rundet eine Zahl auf eine gegebene Anzahl von Nachkommastellen auf.
+```cs
+double num = 3.2483;
+Console.WriteLineMath.Round(num, 2);
+
+// Output: 3.25
+```
+
+#### `Math.Log()`
+Berechnet den Logaritmus mit einer gegebenen Basis. (Alternativ kann man `Math.Log10()` verwenden)
+
+#### `Math.PI`
+Variable mit dem Wert von PI.
+
