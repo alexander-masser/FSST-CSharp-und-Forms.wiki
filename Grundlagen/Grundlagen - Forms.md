@@ -21,3 +21,9 @@ Nun sollte man einen Screen sehen der diesem Screenshot ähnelt:
 - `Properties Window`: Hier kann man Eigenschaften des momentan ausgewählten GUI Elements einsehen.
 
 <img src="https://raw.githubusercontent.com/alexander-masser/FSST-CSharp-und-Forms/refs/heads/main/docs/images/Forms%20Intro/view.png" alt="Description" height="500px">
+
+# Arbeiten mit Forms
+## Elemente Hinzufügen
+Elemente können mit Drag 'n Drop ins Vorschau Fenster hinzugefügt werden.
+
+![Elemente in das Preview Fenster ziehen GIF](https://raw.githubusercontent.com/alexander-masser/FSST-CSharp-und-Forms/refs/heads/main/docs/images/Forms%20Intro/Elements_drag_n_drop.gif)
