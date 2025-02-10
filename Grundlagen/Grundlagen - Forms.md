@@ -20,4 +20,4 @@ Nun sollte man einen Screen sehen der diesem Screenshot ähnelt:
 - `Toolbox`: Hier findet man GUI Elemente, wie Texte, Buttons, und weiteres. Diese kann man über Drag n' Drop in das Vorschaufenster ziehen.
 - `Properties Window`: Hier kann man Eigenschaften des momentan ausgewählten GUI Elements einsehen.
 
-<img src="https://raw.githubusercontent.com/alexander-masser/FSST-CSharp-und-Forms/refs/heads/main/docs/images/Forms%20Intro/view.png" alt="Description">
+<img src="https://raw.githubusercontent.com/alexander-masser/FSST-CSharp-und-Forms/refs/heads/main/docs/images/Forms%20Intro/view.png" alt="Description" height="500px">
