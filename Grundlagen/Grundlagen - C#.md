@@ -1,6 +1,6 @@
 # C# - Grundlagen
 ## Was ist C#?
-C# ist eine von Microsoft entwickelte, Objekt-Orientierte Programmiersprache welche Microsofts Antwort auf Oracle's Java. C#'s Dateiformate sind `.cs` Dateien.
+C# ist eine von Microsoft entwickelte, Objekt-Orientierte Programmiersprache welche Microsofts Antwort auf Oracle's Java sein sollte. C#'s Dateiformate sind `.cs` Dateien.
 
 ## Coding in C#
 Beim Coden in C# ist es wichtig zu bedenken, dass die meisten Sachen Klassenorientiert sind.
@@ -98,6 +98,12 @@ zahl = Convert.ToInt32(Console.ReadLine());
 ```
 
 Siehe [Convert](#convert)
+
+Man kann auch einzelne Charaktere abfragen mit der `ReadKey()` Methode:
+
+```cs
+char c = Console.ReadKey().KeyChar();
+```
 
 
 ### Schleifen / Abfragen
