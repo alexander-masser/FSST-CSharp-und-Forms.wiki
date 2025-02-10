@@ -24,6 +24,6 @@ Nun sollte man einen Screen sehen der diesem Screenshot ähnelt:
 
 # Arbeiten mit Forms
 ## Elemente Hinzufügen
-Elemente können mit Drag 'n Drop ins Vorschau Fenster hinzugefügt werden.
+Elemente können über die **Toolbox** mit Drag 'n Drop ins Vorschaufenster hinzugefügt werden.
 
 ![Elemente in das Preview Fenster ziehen GIF](https://raw.githubusercontent.com/alexander-masser/FSST-CSharp-und-Forms/refs/heads/main/docs/images/Forms%20Intro/Elements_drag_n_drop.gif)
