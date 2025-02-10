@@ -7,3 +7,5 @@ Hier findet ihr detaillierte Erklärungen zu den Mitschriften und Codebeispielen
 
 Mit <3 von Alexander Masser und ChatGPT.
 Viel Erfolg beim lernen!
+
+[[TOC]]
