@@ -1,5 +1,5 @@
 # Forms - GUI Demo
-![Ein Screenshot von dem programmierten Programmes](../../img/GUI%20Demo.png)
+![Ein Screenshot von dem programmierten Programmes](https://github.com/alexander-masser/FSST-CSharp-und-Forms/blob/main/docs/images/GUI%20Demo.png)
 
 ## Form1.cs
 ```cs
