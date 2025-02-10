@@ -27,3 +27,8 @@ Nun sollte man einen Screen sehen der diesem Screenshot ähnelt:
 Elemente können über die **Toolbox** mit Drag 'n Drop ins Vorschaufenster hinzugefügt werden.
 
 ![Elemente in das Preview Fenster ziehen GIF](https://raw.githubusercontent.com/alexander-masser/FSST-CSharp-und-Forms/refs/heads/main/docs/images/Forms%20Intro/Elements_drag_n_drop.gif)
+
+## Elemente bearbeiten
+Elemente können bearbeitet werden, indem man es auswählt und im `Properties` Fenster ihre Eigenschaften ändert.
+
+![Elemente im Properties Tab bearbeiten](https://raw.githubusercontent.com/alexander-masser/FSST-CSharp-und-Forms/refs/heads/main/docs/images/Forms%20Intro/Element_properties.gif)
